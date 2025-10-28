@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int main(){
+	float a, b, x;
+	
+	printf("Nhap so A: ");
+	scanf("%f", &a);
+	
+	printf("Nhap so B: ");
+	scanf("%f", &b);
+	
+	x = -b / a;
+	if(a == 0 && b == 0){
+		printf("Phuong trinh co vo so nghiem");
+	} else if(a == 0 && b != 0){
+		printf("Phuong trinh vo nghiem");		
+	} else {
+		printf("Phuong trinh co nghiem x = %.2f", x);
+	}
+	return 0;
+}
